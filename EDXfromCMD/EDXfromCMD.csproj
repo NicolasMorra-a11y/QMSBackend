@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1A2A022D-A2C3-4AA3-ADD5-7BFF41C64BF4}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EDXfromCMD</RootNamespace>
+    <AssemblyName>EDXfromCMD</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service References\QMSBackendService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceSupport\ServiceKeyBehaviorExtensionElement.cs" />
+    <Compile Include="ServiceSupport\ServiceKeyClientMessageInspector.cs" />
+    <Compile Include="ServiceSupport\ServiceKeyEndpointBehavior.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\DataSources\System.Data.DataSet.datasource" />
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.AssignedUser.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.Assignments.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.CALConfiguration.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.Category.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DirectoryServiceConnectorAPISettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DirectoryServiceObject.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DistributionConfigValues.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DocumentFolder.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DocumentMetaData.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DocumentNode.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DocumentTask.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DSProvider.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DSPSettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.DSResource.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.EDXStatus.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.eStatusFlag.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ExtensionUploadHandle.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.Field.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.FieldContent.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.License.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.LicenseDefinition.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.LicenseModel.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.LicenseOverview.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.LogFileEntry.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QDSDocumentSession.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QDSSettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QMSVersion.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QVPRAPISettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QVSMessage.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QVSSettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QVWSAuthentication.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.QVWSSettings.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.Report.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.SectionAccessTable.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ServerObject.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ServerObjectMetaData.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ServiceInfo.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ServiceStatus.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.ServiceUpdateStatus.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.TaskInfo.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.TaskLogHistoryEntries.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.TaskStatus.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.TaskStatusNode.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.TriggerEDXTaskResult.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\EDXfromCMD.QMSBackendService.UserCALs.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\QMSBackendService\QMSBackendService.wsdl" />
+    <None Include="Service References\QMSBackendService\Service.wsdl" />
+    <None Include="Service References\QMSBackendService\Service.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service1.wsdl" />
+    <None Include="Service References\QMSBackendService\Service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service10.wsdl" />
+    <None Include="Service References\QMSBackendService\Service10.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service11.wsdl" />
+    <None Include="Service References\QMSBackendService\Service11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service12.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service13.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service14.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service15.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service16.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service17.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service18.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service19.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service2.wsdl" />
+    <None Include="Service References\QMSBackendService\Service2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service20.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service3.wsdl" />
+    <None Include="Service References\QMSBackendService\Service3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service4.wsdl" />
+    <None Include="Service References\QMSBackendService\Service4.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service5.wsdl" />
+    <None Include="Service References\QMSBackendService\Service5.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service6.wsdl" />
+    <None Include="Service References\QMSBackendService\Service6.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service7.wsdl" />
+    <None Include="Service References\QMSBackendService\Service7.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service8.wsdl" />
+    <None Include="Service References\QMSBackendService\Service8.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\QMSBackendService\Service9.wsdl" />
+    <None Include="Service References\QMSBackendService\Service9.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\QMSBackendService\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\QMSBackendService\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\QMSBackendService\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\QMSBackendService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
